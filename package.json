@@ -1,0 +1,12 @@
+{
+  "name": "learn-crypto",
+  "version": "1.0.0",
+  "description": "learning crypto algorithm with nodejs openssl",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "author": "fex",
+  "license": "ISC",
+  "type": "module"
+}
